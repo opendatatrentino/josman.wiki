@@ -1,5 +1,7 @@
 Welcome to the odt-doc wiki!
 
+home 0
+
 Some markdown trial:
 
 This is a reflink:
