@@ -1,6 +1,6 @@
 Welcome to the odt-doc wiki! 
 
-This wiki is only for contributors to odt doc. 
+This wiki is only for contributors to jadoc. For usage, see [the user docs template](https://github.com/opendatatrentino/jadoc/blob/master/docs/x.y/index.md)
 
 home 0
 
