@@ -15,3 +15,25 @@ This is a reflink:
 
 
 this is a possible variable? : #{myvar}
+
+
+### Alternatives for tech docs
+
+Along with each release there should be a publication of the current wiki snapshot to the corresponding Github pages project repository
+
+#### Problems:
+* Github wikis are clunky, they are certainly ill suited for long technical documents. And we will have many to publish, along many repositories. 
+* markdown to html conversion may be not so easy. 
+
+#### Possible HTML5 only solutions:
+
+##### <a href="http://www.w3.org/respec/"> ReSpec </a> 
+* it's the system also used for W3C specs
+* lightweight 
+* practically browser only
+* should automatically  generate TOC
+
+##### <a href="https://github.com/oreillymedia/HTMLBook">HTMLBook</a> 
+* specs endorsed by O'Reilly to produce digital books
+* young
+* still no tool to generate TOC
