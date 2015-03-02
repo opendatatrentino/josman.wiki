@@ -1,4 +1,6 @@
-Welcome to the odt-doc wiki!
+Welcome to the odt-doc wiki! 
+
+This wiki is only for contributors to odt doc. 
 
 home 0
 
