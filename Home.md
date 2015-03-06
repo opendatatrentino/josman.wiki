@@ -1,6 +1,6 @@
 Welcome to the jadoc wiki! 
 
-This wiki is only for contributors to jadoc. For usage, see[the user docs template](../docs/README.md)
+This wiki is only for contributors to jadoc. For usage, see[the user docs template](..//tree/master/docs)
 
 home 0
 
